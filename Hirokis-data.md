@@ -10,8 +10,18 @@ There are two experiments, each with triplicate full and low.
 ## PCA and DGE
 Establish the similarity or otherwise between the samples and the genes responding to arginine deprivation.
 
+## With regards to PCA 
+
+* group 1 had greater cell
+** absolute arginine depletion rather than deprivation was causing differential gene expression
+
+* group 2 similar in PCA
+** could be a good thing with regards to finding pluripotency markers
+
 ## GO-term type analysis 
-Hiroki has already looked at some of this but very superficially and GSEA with gene lists that I will try to find from MSigDB or elsewhere.
+Hiroki has already looked at some of this but very superficially
+
+ GSEA with gene lists that I will try to find from MSigDB or elsewhere.
 
 
  
