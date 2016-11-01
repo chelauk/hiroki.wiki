@@ -13,10 +13,10 @@ Establish the similarity or otherwise between the samples and the genes respondi
 ## With regards to PCA 
 
 * group 1 had greater cell
-** absolute arginine depletion rather than deprivation was causing differential gene expression
+    - absolute arginine depletion rather than deprivation was causing differential gene expression
 
 * group 2 similar in PCA
-** could be a good thing with regards to finding pluripotency markers
+    - could be a good thing with regards to finding pluripotency markers
 
 ## GO-term type analysis 
 Hiroki has already looked at some of this but very superficially
