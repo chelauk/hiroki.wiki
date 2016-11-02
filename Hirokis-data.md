@@ -23,7 +23,13 @@ Hiroki has already looked at some of this but very superficially
 
  GSEA with gene lists that I will try to find from MSigDB or elsewhere.
 
+## Second group has 16 significantly differentially expressed genes
 
+GSEA
+ I then created a ranked list by multiplying the log2Fc by the inverse of
+the probability
+
+http://genomespot.blogspot.co.uk/2014/09/data-analysis-step-8-pathway-analysis.html
  
 
 # ChIP-seq
